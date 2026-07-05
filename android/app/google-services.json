@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "852066533000",
+    "project_id": "smr-stores",
+    "storage_bucket": "smr-stores.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:852066533000:android:d8925c4fecfcb8e760693d",
+        "android_client_info": {
+          "package_name": "com.smrstores.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBuYJnlNrHp8_MFFWIjlHNAJObgZ7h74iI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
